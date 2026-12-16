@@ -1,0 +1,3 @@
+const C='yaared-v1';const F=["./", "index.html", "manifest.json", "icons/icon-192.png", "icons/icon-512.png", "img/image1.jpg", "img/image2.jpg", "img/image3.jpg", "img/image4.jpg", "img/image5.jpg", "img/image6.jpg", "img/image7.jpg", "img/image8.jpg", "img/image9.jpg", "img/image10.jpg", "img/image11.jpg", "img/image12.jpg", "img/image13.jpg", "img/image14.jpg", "img/image15.jpg", "img/image16.jpg", "img/image17.jpg", "img/image18.jpg", "img/image19.jpg", "img/image20.jpg"];
+self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F))));
+self.addEventListener('fetch',e=>e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request))));
